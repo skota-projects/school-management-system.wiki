@@ -1,6 +1,6 @@
 # School Management System
 
-An open-source web app for running a school: admissions, attendance, timetables, exams, fees and announcements in one place. Each school runs its own copy on its own server, so its data stays separate from every other school's.
+A web app for running a school: admissions, attendance, timetables, exams, fees and announcements in one place. Each school runs its own copy on its own server, so its data stays separate from every other school's.
 
 > **Status:** early development. The frontend and backend are scaffolds so far. This page describes the v1 design, not features you can use today.
 
@@ -162,7 +162,7 @@ Each module owns its tables and refers to other modules only by id or event.
 
 ### Deployment
 
-A school installs the system with one `compose.yaml` and one `.env` file, with no code changes.
+A school installs the system with one `compose.yaml` and one `.env` file, with no code changes. Deploying or hosting the app needs written permission from the copyright holder (see the [license](https://github.com/skota-projects/school-management-system/blob/main/LICENSE)).
 
 | Service | Purpose |
 | --- | --- |
@@ -179,4 +179,4 @@ The design targets 2 GB of RAM for the whole stack, on `linux/amd64` or `linux/a
 - [Source code](https://github.com/skota-projects/school-management-system)
 - [Changelog](https://github.com/skota-projects/school-management-system/blob/main/CHANGELOG.md)
 - [Report an issue](https://github.com/skota-projects/school-management-system/issues)
-- [MIT License](https://github.com/skota-projects/school-management-system/blob/main/LICENSE)
+- [License: All Rights Reserved](https://github.com/skota-projects/school-management-system/blob/main/LICENSE)
